@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Student Profile</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: whitesmoke;
+            color: black;
+        }
+        nav{
+            background-color: darkblue;
+            padding: 9px;
+        }
+        nav ul{
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        nav ul li a:hover{
+            color: yellow;
+        }
+        .header{
+            text-align: center;
+            background-color: lightblue;
+            padding: 12px;
+        }
+        .header h1{
+            margin: 0;
+            color: darkblue;
+            font-size: 25px;
+        }
+        .header p{
+            margin: 4px 0 0;
+            font-size: 14px;
+        }
+        .profile-card{
+            position: relative;
+            width: 90%;
+            height: 200px;
+            margin: 12px auto;
+            background-color: white;
+            border: 2px solid lightgray;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+        }
+        .badge{
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: green;
+            color: white;
+            padding: 5px 9px;
+            border-radius: 5px;
+            font-size: 11px;
+        }
+        .profile-card img{
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 6px solid darkblue;
+        }
+        .profile-info{
+            text-align: center;
+        }
+        .profile-card h2{
+            color: darkblue;
+            margin: 0 0 5px;
+            font-size: 30px;
+        }
+        .profile-card p{
+            color: black;
+            margin: 3px;
+            font-size: 13px;
+        }
+        .profile-button{
+            display: inline-block;
+            background-color: darkblue;
+            color: white;
+            padding: 6px 14px;
+            text-decoration: none;
+            border: 2px solid darkblue;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+        .profile-button:hover{
+            background-color: green;
+            border-color: green;
+        }
+        .main-content{
+            width: 90%;
+            margin: 10px auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 10px;
+        }
+        .bottom-content{
+            width: 90%;
+            margin: 10px auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 10px;
+        }
+        .section{
+            background-color: white;
+            padding: 10px;
+            border: 1px solid lightgray;
+        }
+        .section h2{
+            color: darkblue;
+            font-size: 17px;
+            margin: 0;
+            border-bottom: 2px solid lightblue;
+            padding-bottom: 4px;
+        }
+        .section p{
+            margin: 10px 0;
+            font-size: 15px;
+        }
+        .academic-grid{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 7px;
+        }
+        .academic-box{
+            background-color: aliceblue;
+            padding: 7px;
+            border: 1px solid lightblue;
+        }
+        .academic-box h3{
+            color: darkblue;
+            margin: 0 0 3px;
+            font-size: 15px;
+        }
+        .academic-box p{
+            margin: 0;
+            font-size: 15px;
+        }
+        .skills{
+            display: flex;
+            margin-top: 20px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .skill{
+            background-color: lightblue;
+            padding: 9px 9px;
+            border: 1px solid blue;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+        .achievement{
+            background-color: beige;
+            padding: 5px;
+            margin-bottom: 4px;
+            margin-top: 10px;
+            border-left: 4px solid orange;
+            font-size: 15px;
+        }
+        footer{
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 7px;
+            margin-top: 5px;
+        }
+        footer p{
+            margin: 6.5px;
+            font-size: 14px;
+        }
+        @media(max-width: 700px){
+            nav ul{
+                gap: 12px;
+            }
+            nav ul li a{
+                font-size: 12px;
+            }
+            .header h1{
+                font-size: 20px;
+            }
+           .profile-card{
+                width: 90%;
+            }
+            .main-content,.bottom-content{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Results</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="header">
+        <h1>Bangladesh University of Professionals</h1>
+        <p>Student Profile Portal</p>
+    </div>
+    <div class="profile-card">
+        <div class="badge">Active Student</div>
+        <img src="c:\Users\HP\Downloads\3c9b72ed-7883-4ec8-a062-8469891c5a26.jpeg" alt="Student Profile Picture">
+        <div class="profile-info">
+            <h2>Rifat Tabassum Mehrin</h2>
+            <p>Department of Information and Communication Technology</p>
+            <p>Section A | BICE 2024</p>
+            <a href="#" class="profile-button">View Full Profile</a>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="section">
+            <h2>Personal Information</h2>
+            <p><strong>Student ID:</strong>24549010033</p>
+            <p><strong>Email:</strong>rifatmehrin1177@gmail.com </p>
+            <p><strong>Contact:</strong>01621270640</p>
+</div>
+        <div class="section">
+            <h2>Academic Information</h2>
+            <div class="academic-grid">
+                <div class="academic-box">
+                    <h3>Program</h3>
+                    <p>B.Sc. in Information and Communication Technology</p>
+                </div>
+                <div class="academic-box">
+                    <h3>Batch</h3>
+                    <p>BICE 2024</p>
+                </div>
+                <div class="academic-box">
+                    <h3>Current Semester</h3>
+                    <p>6th Semester</p>
+                </div>
+                <div class="academic-box">
+                    <h3>CGPA</h3>
+                    <p>3.61</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bottom-content">
+        <div class="section">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">C++</div>
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Java</div>
+                <div class="skill">Database</div>
+                <div class="skill">MATLAB</div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>Achievements</h2>
+            <div class="achievement">
+                <strong>Programming Contest:</strong>
+                 Participated in an inter-university programming contest.
+            </div>
+            <div class="achievement">
+                <strong>Academic Achievement:</strong>
+                Successfully completed multiple ICT-related academic projects.
+            </div>
+            <div class="achievement">
+                <strong>Web Development:</strong>
+                Developed several basic HTML and CSS webpages.
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>All Rights Reserved © BUP, 2026</p>
+    </footer>
+</body>
+</html>
